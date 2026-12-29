@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="Furniture_Store.API/Furniture_Store.API.csproj" />
+  <Project Path="Furniture_Store.Core/Furniture_Store.Core.csproj" />
+  <Project Path="Furniture_Store.Infra/Furniture_Store.Infra.csproj" />
 </Solution>
